@@ -697,3 +697,23 @@ header::before {
     margin-top: 40px;
   }
 }
+
+
+/* Bouton WhatsApp noir sur la page d’accueil */
+.hero .whatsapp-cta {
+  background: #000000;
+  color: #ffffff;
+}
+
+/* Portrait mieux proportionné sur téléphone */
+@media (max-width: 768px) {
+  .hero-photo {
+    width: min(280px, calc(100% - 40px));
+    margin: 30px auto 12px;
+    padding: 8px;
+  }
+
+  .hero-photo img {
+    border-radius: 22px;
+  }
+}
