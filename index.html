@@ -5,15 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>John Kamba | Développeur Web</title>
 <link rel="stylesheet" href="style.css">
-
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-
 <header>
-  
   <nav>
     <a href="index.html" class="btn">Accueil</a>
     <a href="about.html" class="btn">À propos</a>
@@ -23,20 +20,17 @@
 </header>
 
 <section class="hero fade-in">
-  <img src="cadet.png" class="profile-img">
+  <img src="cadet.png" class="profile-img" alt="John Kamba, développeur web">
   <h1 class="typing">John Kamba</h1>
-  
   <h2>Développeur Web</h2>
   <p class="typing">Je crée des expériences digitales modernes et performantes.</p>
-
   <a href="contact.html" class="btn">Me contacter</a>
+  <a href="https://wa.me/243981243547" class="btn whatsapp-cta" target="_blank" rel="noopener">M’écrire sur WhatsApp</a>
 </section>
+
 <section class="problem-solution">
-
   <h2>Vous avez un problème ? Je vous apporte la solution</h2>
-
   <div class="ps-container">
-
     <div class="ps-box">
       <h3>❌ Votre problème</h3>
       <ul>
@@ -45,7 +39,6 @@
         <li>Difficile de trouver des clients</li>
       </ul>
     </div>
-
     <div class="ps-box">
       <h3>✅ Ma solution</h3>
       <ul>
@@ -54,83 +47,46 @@
         <li>Site qui attire des clients</li>
       </ul>
     </div>
-
   </div>
-
 </section>
-  
 
 <section class="testimonials">
-
   <h2 class="typing">Ce que disent mes clients</h2>
-
   <div class="testimonials-container">
-
     <div class="testimonial-card">
-      <p class="typing">
-        “Très satisfait du travail ! Le site est rapide, moderne et exactement
-        comme je voulais. Je recommande fortement.”
-      </p>
+      <p class="typing">“Très satisfait du travail ! Le site est rapide, moderne et exactement comme je voulais. Je recommande fortement.”</p>
       <h4>- Client 1</h4>
     </div>
-
     <div class="testimonial-card">
-      <p class="typing">
-        “Professionnel, sérieux et à l’écoute. Mon projet a été réalisé rapidement
-        avec un excellent résultat.”
-      </p>
+      <p class="typing">“Professionnel, sérieux et à l’écoute. Mon projet a été réalisé rapidement avec un excellent résultat.”</p>
       <h4>- Client 2</h4>
     </div>
-
     <div class="testimonial-card">
-      <p class="typing">
-        “Très bonne collaboration ! Le design est propre et le site fonctionne
-        parfaitement sur téléphone.”
-      </p>
+      <p class="typing">“Très bonne collaboration ! Le design est propre et le site fonctionne parfaitement sur téléphone.”</p>
       <h4>- Client 3</h4>
     </div>
-
   </div>
-
 </section>
+
 <footer>
   <p>© 2026 John Kamba</p>
 </footer>
-<!-- Boutons flottants pro -->
-<div class="floating-buttons">
 
-  <!-- WhatsApp -->
-  <a href="https://wa.me/243981243547" class="float-btn whatsapp" target="_blank">
-    <span>WhatsApp</span>
-    💬
-  </a>
-
-  <!-- Accueil -->
-  <a href="index.html" class="float-btn home">
-    <span>Accueil</span>
-    🏠
-  </a>
-  <script>
+<script>
 const texts = document.querySelectorAll(".typing");
-
 texts.forEach((el) => {
   const text = el.innerText;
   el.innerText = "";
   let i = 0;
-
   function type() {
     if (i < text.length) {
       el.innerText += text.charAt(i);
       i++;
-      setTimeout(type, 40); // vitesse (plus petit = plus rapide)
+      setTimeout(type, 40);
     }
   }
-
   type();
 });
 </script>
-
-
-</div>
 </body>
 </html>
