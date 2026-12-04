@@ -1221,3 +1221,27 @@ body:has(header .mobile-menu[open]) {
     padding: 18px 14px;
   }
 }
+
+
+/* Portrait plus compact avec un relief clair sur les bords */
+.hero-photo {
+  width: min(320px, calc(100% - 40px));
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  background: #f1f2f4;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08), 0 3px 8px rgba(15, 23, 42, 0.04);
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+
+@media (max-width: 768px) {
+  .hero-photo {
+    width: min(280px, calc(100% - 40px));
+    margin-top: 30px;
+  }
+}
