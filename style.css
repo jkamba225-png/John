@@ -412,3 +412,34 @@ input, textarea {
     margin-top: 12px;
   }
 }
+
+
+/* Menu et boutons de contact sur téléphone */
+@media (max-width: 768px) {
+  header nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  header nav .btn {
+    margin: 0;
+    padding: 12px 14px;
+    text-align: center;
+  }
+
+  .hero .btn {
+    display: block;
+    width: min(100%, 280px);
+    box-sizing: border-box;
+    margin: 14px auto 0;
+  }
+
+  .hero .whatsapp-cta {
+    background: #25D366;
+    color: white;
+  }
+}
