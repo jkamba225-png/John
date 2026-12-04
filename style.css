@@ -1245,3 +1245,22 @@ body:has(header .mobile-menu[open]) {
     margin-top: 30px;
   }
 }
+
+
+/* Page À propos : portrait et bouton d’action */
+.about-img img {
+  width: min(300px, 80vw);
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+}
+
+.about-text > .btn {
+  background: #000000;
+  color: #ffffff;
+}
+
+.about-text > .btn:hover {
+  background: #222222;
+  color: #ffffff;
+}
