@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>John Kamba | Développeur Web</title>
-<link rel="stylesheet" href="style.css?v=feridun-layout-20261204">
+<link rel="stylesheet" href="style.css?v=contact-section-20261204">
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
@@ -75,6 +75,42 @@
   </div>
 </section>
 
+<section class="home-contact" id="contact-me" aria-labelledby="home-contact-title">
+  <div class="home-contact-heading">
+    <p class="home-contact-eyebrow">CONTACT</p>
+    <h2 id="home-contact-title">Toujours prêt à échanger</h2>
+    <p>N’hésite pas à me contacter pour parler d’un projet, d’une collaboration ou d’une opportunité.</p>
+  </div>
+  <div class="home-contact-grid">
+    <div class="home-contact-info">
+      <h3>Mes coordonnées</h3>
+      <p>Tu peux m’écrire directement par e-mail ou me joindre sur WhatsApp.</p>
+      <ul class="home-contact-list">
+        <li><span>Gmail</span><a href="mailto:jkamba225@gmail.com">jkamba225@gmail.com</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/243981243547" target="_blank" rel="noopener">+243 981 243 547</a></li>
+      </ul>
+    </div>
+    <form class="home-contact-form" id="home-contact-form">
+      <h3>Parlons de ton projet</h3>
+      <div class="home-contact-fields">
+        <label class="home-contact-field">Nom
+          <input type="text" id="home-contact-name" name="name" placeholder="Ton nom" autocomplete="name" required>
+        </label>
+        <label class="home-contact-field">Sujet
+          <input type="text" id="home-contact-subject" name="subject" placeholder="Sujet du message" required>
+        </label>
+        <label class="home-contact-field home-contact-field--full">E-mail
+          <input type="email" id="home-contact-email" name="email" placeholder="ton.adresse@email.com" autocomplete="email" required>
+        </label>
+        <label class="home-contact-field home-contact-field--full">Description
+          <textarea id="home-contact-message" name="message" placeholder="Décris brièvement ton projet ou ta demande" rows="5" required></textarea>
+        </label>
+        <button class="home-contact-submit home-contact-field--full" type="submit">Envoyer sur WhatsApp</button>
+      </div>
+    </form>
+  </div>
+</section>
+
 <footer>
   <p>© 2026 John Kamba</p>
 </footer>
@@ -93,6 +129,23 @@ texts.forEach((el) => {
     }
   }
   type();
+});
+</script>
+<script>
+const homeContactForm = document.getElementById("home-contact-form");
+homeContactForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = document.getElementById("home-contact-name").value.trim();
+  const subject = document.getElementById("home-contact-subject").value.trim();
+  const email = document.getElementById("home-contact-email").value.trim();
+  const message = document.getElementById("home-contact-message").value.trim();
+  const text = [
+    "Nom : " + name,
+    "Sujet : " + subject,
+    "E-mail : " + email,
+    "Description : " + message
+  ].join("\n");
+  window.open("https://wa.me/243981243547?text=" + encodeURIComponent(text), "_blank", "noopener,noreferrer");
 });
 </script>
 </body>
