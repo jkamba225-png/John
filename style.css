@@ -615,3 +615,44 @@ body {
   background: #ffffff;
   color: #0f172a;
 }
+
+
+/* Signature JK et style clair du menu mobile */
+header::before {
+  content: "JK";
+  position: fixed;
+  top: 15px;
+  left: 24px;
+  z-index: 1300;
+  color: #0f172a;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+/* Bouton de discussion blanc */
+.float-btn.whatsapp {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  header {
+    background: #ffffff;
+  }
+
+  .menu-toggle span {
+    background: #0f172a;
+  }
+
+  header .mobile-menu nav {
+    background: #ffffff;
+  }
+
+  header .mobile-menu nav .btn {
+    color: #0f172a;
+  }
+}
