@@ -1284,3 +1284,54 @@ body:has(header .mobile-menu[open]) {
 .floating-buttons {
   display: none !important;
 }
+
+
+/* Bouton fixe pour choisir le thème clair ou sombre */
+.theme-toggle {
+  position: fixed;
+  top: 10px;
+  left: 72px;
+  z-index: 1303;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  cursor: pointer;
+}
+
+.theme-toggle svg { width: 21px; height: 21px; }
+.theme-toggle:hover { background: #f3f4f6; }
+.theme-toggle:focus-visible { outline: 3px solid #94a3b8; outline-offset: 2px; }
+
+/* Palette sombre lisible sur toutes les pages */
+html[data-theme="dark"] body { background: #0b1220; color: #f3f4f6; }
+html[data-theme="dark"] header { background: #0b1220; }
+html[data-theme="dark"] header::before { color: #f3f4f6; }
+html[data-theme="dark"] .menu-toggle span { background: #f3f4f6; }
+html[data-theme="dark"] header .mobile-menu > nav { background: #0b1220; }
+html[data-theme="dark"] header .mobile-menu > nav .btn { color: #f3f4f6; }
+html[data-theme="dark"] .theme-toggle { border-color: #374151; background: #111827; color: #f9fafb; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3); }
+html[data-theme="dark"] .theme-toggle:hover { background: #1f2937; }
+html[data-theme="dark"] .hero p, html[data-theme="dark"] .welcome-banner h1 { color: #d1d5db; }
+html[data-theme="dark"] .hero-photo { border-color: #374151; background: #111827; }
+html[data-theme="dark"] .card, html[data-theme="dark"] .service-card, html[data-theme="dark"] .testimonial-card { border-color: #374151; background: #111827; color: #f3f4f6; }
+html[data-theme="dark"] .problem-solution .ps-box { border-color: #374151; background: #111827; color: #f3f4f6; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3); }
+html[data-theme="dark"] .problem-solution .ps-box h3, html[data-theme="dark"] .problem-solution .ps-box li { color: #f3f4f6; }
+html[data-theme="dark"] .overlay { background: #111827; color: #f9fafb; }
+html[data-theme="dark"] .home-contact { border-color: #374151; background: #111827; color: #f3f4f6; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3); }
+html[data-theme="dark"] .home-contact-heading > p:last-child, html[data-theme="dark"] .home-contact-info > p { color: #d1d5db; }
+html[data-theme="dark"] .home-contact-list li span { color: #cbd5e1; }
+html[data-theme="dark"] .home-contact-list a { color: #f9fafb; }
+html[data-theme="dark"] .home-contact-form { border-color: #374151; background: #0b1220; color: #f3f4f6; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); }
+html[data-theme="dark"] .home-contact-field { color: #e5e7eb; }
+html[data-theme="dark"] .home-contact-field input, html[data-theme="dark"] .home-contact-field textarea, html[data-theme="dark"] input, html[data-theme="dark"] textarea { border-color: #4b5563; background: #111827; color: #f9fafb; }
+html[data-theme="dark"] .home-contact-field input::placeholder, html[data-theme="dark"] .home-contact-field textarea::placeholder { color: #9ca3af; }
+html[data-theme="dark"] .home-contact-submit { background: #f9fafb; color: #111827; }
+html[data-theme="dark"] .about-text > .btn, html[data-theme="dark"] .hero .whatsapp-cta { background: #f9fafb; color: #111827; }
+html[data-theme="dark"] footer { color: #d1d5db; }
