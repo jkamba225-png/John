@@ -1264,3 +1264,17 @@ body:has(header .mobile-menu[open]) {
   background: #222222;
   color: #ffffff;
 }
+
+
+/* Cartes Problème et Solution de l’accueil, coordonnées avec Contact */
+.problem-solution .ps-box {
+  border: 1px solid #e1e5e9;
+  background: #f6f7f8;
+  color: #0f172a;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.problem-solution .ps-box h3,
+.problem-solution .ps-box li {
+  color: #0f172a;
+}
