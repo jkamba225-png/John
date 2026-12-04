@@ -582,3 +582,36 @@ input, textarea {
     display: none;
   }
 }
+
+
+/* Fond clair sur toutes les pages */
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* Garder un bon contraste sur les cartes foncées */
+.card,
+.service-card,
+.testimonial-card,
+.ps-box {
+  color: #ffffff;
+}
+
+/* Titre d’accueil */
+.welcome-banner {
+  padding: 24px 16px 0;
+  color: #0f172a;
+  text-align: center;
+}
+
+.welcome-banner h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 5vw, 2.5rem);
+}
+
+/* Témoignages sur fond blanc */
+.testimonials {
+  background: #ffffff;
+  color: #0f172a;
+}
