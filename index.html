@@ -20,6 +20,11 @@
   </nav></details>
 </header>
 
+<section class="welcome-banner" aria-live="polite">
+  <h1 id="welcome-title">Welcome to my portfolio</h1>
+</section>
+
+
 <section class="hero fade-in">
   <img src="cadet.png" class="profile-img" alt="John Kamba, développeur web">
   <h1 class="typing">John Kamba</h1>
@@ -91,3 +96,10 @@ texts.forEach((el) => {
 </script>
 </body>
 </html>
+
+<script>
+window.setTimeout(() => {
+  const title = document.getElementById("welcome-title");
+  if (title) title.textContent = "Bienvenue sur mon portfolio";
+}, 5000);
+</script>
