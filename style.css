@@ -1278,3 +1278,9 @@ body:has(header .mobile-menu[open]) {
 .problem-solution .ps-box li {
   color: #0f172a;
 }
+
+
+/* Masquer les boutons flottants sur toutes les pages */
+.floating-buttons {
+  display: none !important;
+}
