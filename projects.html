@@ -5,10 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mes maquettes | John Kamba</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.preview-dialog {
+  width: min(92vw, 1200px);
+  max-width: none;
+  max-height: 92vh;
+  box-sizing: border-box;
+  overflow: auto;
+  padding: 16px;
+  border: 0;
+  border-radius: 12px;
+  background: #0f172a;
+  color: white;
+}
+.preview-dialog::backdrop {
+  background: rgba(2, 6, 23, 0.88);
+}
+.preview-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.preview-dialog-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.preview-close {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 24px;
+  cursor: pointer;
+}
+.preview-dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(92vh - 88px);
+  object-fit: contain;
+  border-radius: 8px;
+}
+</style>
 </head>
 
 <body>
-
 <header>
   <nav>
     <a href="index.html" class="btn">Accueil</a>
@@ -26,7 +71,7 @@
       <div class="overlay">
         <h3>Maquette de boutique en ligne</h3>
         <p>Proposition visuelle d’une boutique en ligne</p>
-        <a href="commerce.png" class="btn" target="_blank" rel="noopener">Voir la maquette</a>
+        <a href="commerce.png" class="btn project-preview">Voir la maquette</a>
       </div>
     </div>
 
@@ -35,7 +80,7 @@
       <div class="overlay">
         <h3>Maquette d’application de gestion</h3>
         <p>Concept d’interface pour une application</p>
-        <a href="application.png" class="btn" target="_blank" rel="noopener">Voir la maquette</a>
+        <a href="application.png" class="btn project-preview">Voir la maquette</a>
       </div>
     </div>
 
@@ -44,15 +89,22 @@
       <div class="overlay">
         <h3>Maquette de portfolio</h3>
         <p>Proposition de design pour un portfolio</p>
-        <a href="portfolio.png" class="btn" target="_blank" rel="noopener">Voir la maquette</a>
+        <a href="portfolio.png" class="btn project-preview">Voir la maquette</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Boutons flottants -->
+<dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
+  <div class="preview-dialog-header">
+    <h2 id="preview-title">Aperçu de la maquette</h2>
+    <button class="preview-close" type="button" aria-label="Fermer l’aperçu">×</button>
+  </div>
+  <img class="preview-dialog-image" id="preview-dialog-image" src="" alt="">
+</dialog>
+
 <div class="floating-buttons">
-  <a href="https://wa.me/243981243547" class="float-btn whatsapp" target="_blank">
+  <a href="https://wa.me/243981243547" class="float-btn whatsapp" target="_blank" rel="noopener">
     <span>WhatsApp</span> 💬
   </a>
   <a href="index.html" class="float-btn home">
@@ -63,6 +115,33 @@
 <footer>
   <p>© 2026 John Kamba</p>
 </footer>
+
+<script>
+const previewDialog = document.getElementById("preview-dialog");
+const previewDialogImage = document.getElementById("preview-dialog-image");
+const previewTitle = document.getElementById("preview-title");
+
+document.addEventListener("click", (event) => {
+  const previewButton = event.target.closest(".project-preview");
+  if (!previewButton) return;
+
+  event.preventDefault();
+  const projectCard = previewButton.closest(".project-card");
+  const projectImage = projectCard.querySelector("img");
+  previewTitle.textContent = projectCard.querySelector("h3").textContent;
+  previewDialogImage.src = projectImage.currentSrc || projectImage.src;
+  previewDialogImage.alt = projectImage.alt;
+  previewDialog.showModal();
+});
+
+document.querySelector(".preview-close").addEventListener("click", () => {
+  previewDialog.close();
+});
+
+previewDialog.addEventListener("click", (event) => {
+  if (event.target === previewDialog) previewDialog.close();
+});
+</script>
 
 </body>
 </html>
