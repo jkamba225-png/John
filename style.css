@@ -384,3 +384,31 @@ input, textarea {
     margin-top: 12px;
   }
 }
+
+
+/* Cartes de maquettes adaptées aux petits écrans */
+@media (max-width: 768px) {
+  .project-card {
+    cursor: default;
+  }
+
+  .project-card img {
+    display: block;
+    height: auto;
+    max-height: 300px;
+  }
+
+  .overlay {
+    position: static;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #1e293b;
+    opacity: 1;
+  }
+
+  .overlay .btn {
+    margin-top: 12px;
+  }
+}
